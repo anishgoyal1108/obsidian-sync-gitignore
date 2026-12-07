@@ -1,0 +1,9 @@
+{
+  "id": "sync-gitignore",
+  "name": "Sync Gitignore",
+  "version": "0.3.0",
+  "minAppVersion": "1.5.0",
+  "description": "Excludes from Obsidian Sync the folders that git repositories inside the vault ignore.",
+  "author": "Anish Goyal",
+  "isDesktopOnly": true
+}
